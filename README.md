@@ -46,7 +46,7 @@ A digital logic circuit designed using basic logic gates to convert 4-bit binary
 
 **Components:** 74HC04, 74HC08, 74HC32, Seven-Segment Display, 4-Position DIP Switch, Resistor, Power Supply.
 
-**Documentation:** [View Seven-Segment Display Documentation](05-Hex-to-Seven-Segment/README.md)
+**Documentation:** [View Seven-Segment Display Documentation](05-Hex-to-Seven-Segment-Using-Basic-Gate/README.md)
 
 ## Tools & Technologies
 
